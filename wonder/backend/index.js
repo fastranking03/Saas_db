@@ -19,6 +19,6 @@ app.use("/admin", adminRoutes);
 app.use(tenantResolver);
 app.use("/auth", authRoutes);
 
-app.listen(5000, () => {
+app.listen(process.env.PORT, () => {
   console.log("Server running on port 5000");
 });
